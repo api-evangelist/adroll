@@ -1,0 +1,80 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.adroll.com/pricing
+sources:
+- https://www.adroll.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: negotiated
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Self-Service Ads
+published: false
+note: Packaging page with no numeric prices; FAQ notes dynamic CPM pricing and no minimum spend.
+plan_count: 5
+plans:
+- name: Self-Service Ads
+  price_text: Pay-as-you-go advertising.
+  period: none
+  included_quota: Cross-channel attribution & social ads available as add-ons.
+- name: Managed Services Ads
+  price_text: Contact Sales
+  period: none
+  included_quota: Managed services with qualifying ad spend.
+- name: Managed Services Advanced Package
+  price_text: Contact Sales
+  period: none
+  included_quota: Full AdRoll platform, free ad credits, guaranteed services; annual commitment
+- name: Account-Based Advertising
+  price_text: Request a Demo
+  period: none
+- name: Account-Based Retargeting
+  price_text: No fee to get started and pay only for media.
+  period: none
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models: []
+  units: []
+  plans:
+  - name: Self-Service Ads
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Managed Services Ads
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Managed Services Advanced Package
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Account-Based Advertising
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Account-Based Retargeting
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
